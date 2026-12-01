@@ -1,6 +1,6 @@
 ﻿Num;Doublons;Épreuve;Performance;Nom;Prénom;Date;Lieu
 1;1;50 m;6''94;Séveno;Gabin;24/05/2026;Franconville
-2;1;50 m (i);7''33;Fontaine;Marius;22/03/2026;Nogent-sur-Oise
+2;1;50 m (i);7''23;Séveno;Gabin;29/11/2026;Viry-Châtillon
 3;1;1 000 m;3'05''69;Poli;Ange;24/05/2026;Franconville
 4;1;1 000 m (i);3'14''21;Poli;Ange;21/03/2026;Eaubonne
 5;1;2 000 m;7'02''00;Poli;Ange;08/02/2026;Vincennes
@@ -16,7 +16,7 @@
 15;1;Longueur (i);4m42;Fontaine;Marius;18/01/2026;Pantin
 16;0;Triple Saut;-;-;-;-;-
 17;0;Triple Saut (i);-;-;-;-;-
-18;1;Médecine Ball (3 kg) (i);5m80;Blondel;Edgar;18/01/2026;Pantin
+18;1;Médecine Ball (3 kg) (i);7m00;Bonnier;Marceau;29/11/2026;Viry-Châtillon
 19;1;Poids (3 kg);9m69;Fontaine;Marius;14/06/2026;Aulnay-sous-Bois
 20;1;Poids (3 kg) (i);9m09;Raymond;Isaac;30/11/2024;Pantin
 21;1;Disque (1 kg);22m81;Poli;Ange;14/05/2026;Joinville-le-Pont
@@ -27,5 +27,5 @@
 26;1;Tétrathlon Disque;1 764 Pts;Poli;Ange;07/06/2026;Cormeilles-en-Parisis
 27;1;Tétrathlon Longueur (i);1 677 Pts;Poli;Ange;21/03/2026;Eaubonne
 28;0;Tétrathlon Perche (i);-;-;-;-;-
-29;1;4 × 60 m;36''81;Vincennes;Athlétic;04/06/2025;Vincennes
-30;1;4 × 60 m Mixte;31''34;Vincennes;Athlétic;24/05/2026;Franconville
+29;1;4 × 60 m;36''81;Vincennes;Athletic;04/06/2025;Vincennes
+30;1;4 × 60 m Mixte;31''34;Vincennes;Athletic;24/05/2026;Franconville

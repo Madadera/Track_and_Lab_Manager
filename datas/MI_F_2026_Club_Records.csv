@@ -4,12 +4,12 @@
 3;1;60 m (i);8''51;Bousses;Maéva;05/12/2010;Eaubonne
 4;1;80 m;10''91;Nabavian;Sofia;23/10/2021;Franconville
 5;1;100 m;13''18;Okitadjanga;Léna;09/06/2018;Cormeilles-en-Parisis
-6;1;120 m;15''95;Launay;Juliette;08/06/2024;Villejuif
+6;1;120 m;15''95;Jason Launay;Juliette;08/06/2024;Villejuif
 7;1;800 m (i);2'34''61;Bousses;Maéva;05/12/2010;Eaubonne
 8;2;1 000 m;3'16''28;Bousses;Maéva;12/06/2010;Bondy
-9;1;1 000 m (i);3'25''53;Launay;Juliette;24/03/2024;Paris
+9;1;1 000 m (i);3'25''53;Jason Launay;Juliette;24/03/2024;Paris
 10;1;2 000 m;7'18''01;Bousses;Maéva;06/06/2010;Versailles
-11;1;5 km;21'31'';Vinel Jahard;Adèle;10/12/2023;Thiais
+11;1;5 km;21'31'';Vinel-Jahard;Adèle;10/12/2023;Thiais
 12;0;30 Minutes;-;-;-;-;-
 13;1;2 000 m Marche;11'52''80;Bousses;Maéva;14/03/2010;Villejuif
 14;1;2 000 m Marche (i);11'56''41;Bousses;Maéva;21/03/2010;Nogent-sur-Oise
@@ -23,7 +23,7 @@
 22;1;Hauteur;1m65;Okitadjanga;Léna;30/05/2019;L'Haÿ-les-Roses
 23;2;Hauteur (i);1m57;Okitadjanga;Léna;09/02/2019;Paris
 24;2;Perche;2m40;Falletti;Marion;07/06/2026;Villejuif
-25;1;Perche (i);2m20;Falletti;Marion;22/03/2026;Nogent-sur-Oise
+25;1;Perche (i);2m30;Falletti;Marion;29/11/2026;Viry-Châtillon
 26;1;Longueur;5m22;Élurse;Luna;10/06/2017;Ivry-sur-Seine
 27;2;Longueur (i);5m05;Alabert;Clara;12/03/2023;Nogent-sur-Oise
 28;1;Triple Saut;10m73;Bousses;Maéva;02/10/2010;Ivry-sur-Seine
@@ -37,7 +37,7 @@
 36;1;Triathlon (Anciennes Tables);121 Pts;Okitadjanga;Léna;30/05/2019;L'Haÿ-les-Roses
 37;1;Triathlon (i) (Anciennes Tables);112 Pts;Okitadjanga;Léna;09/02/2019;Paris
 38;1;Triathlon;87 Pts;Messal;Alice;10/10/2026;Thiais
-39;1;Triathlon (i);90 Pts;Julhe;Lili;30/11/2024;Paris
+39;2;Triathlon (i);90 Pts;Messal;Alice;29/11/2026;Viry-Châtillon
 40;1;Heptathlon;3 881 Pts;Bousses;Maéva;03/07/2010;Saint-Florentin
 41;1;Pentathlon (i);2 912 Pts;Okitadjanga;Léna;02/03/2019;Eaubonne
 42;1;Équip'Athlé;381 Pts;Vincennes;Athletic;27/05/2018;Ivry-sur-Seine
